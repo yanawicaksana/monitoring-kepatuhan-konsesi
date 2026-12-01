@@ -1,5 +1,11 @@
 # Monitoring Kepatuhan Konsesi
 
+[![tests](https://github.com/yanawicaksana/monitoring-kepatuhan-konsesi/actions/workflows/tests.yml/badge.svg)](https://github.com/yanawicaksana/monitoring-kepatuhan-konsesi/actions/workflows/tests.yml)
+![python](https://img.shields.io/badge/python-3.10%20|%203.12%20|%203.13-blue)
+![versi](https://img.shields.io/badge/workflow-v2.0.0-informational)
+
+![Alur pipeline](docs/diagram_alur.png)
+
 Pipeline yang menilai setiap **blok konsesi** terhadap dua aturan ruang:
 
 1. **Zona penyangga kawasan lindung**: berapa persen luas blok yang masuk buffer kawasan lindung.
@@ -23,7 +29,8 @@ lengkap dengan laporan validasi, kamus data, dan manifest untuk audit.
 ### Di komputer sendiri
 
 ```bash
-cd monitoring_kepatuhan             # masuk ke folder project (folder yang berisi README ini)
+git clone https://github.com/yanawicaksana/monitoring-kepatuhan-konsesi.git
+cd monitoring-kepatuhan-konsesi     # (atau ekstrak zip lalu masuk ke foldernya)
 python -m venv .venv                # opsional, tapi disarankan
 source .venv/bin/activate           # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -35,9 +42,8 @@ python run_pipeline.py              # 2) jalankan semua site
 ### Di Google Colab
 
 ```python
-# upload zip project ke /content lalu:
-!unzip -q monitoring_kepatuhan.zip -d /content
-%cd /content/monitoring_kepatuhan
+!git clone -q https://github.com/yanawicaksana/monitoring-kepatuhan-konsesi.git
+%cd /content/monitoring-kepatuhan-konsesi
 !pip install -q -r requirements.txt
 !python -m pytest -q
 !python run_pipeline.py
@@ -80,7 +86,10 @@ Notebook `monitoring_kepatuhan.ipynb` menjalankan hal yang sama dari Jupyter/Col
 ## 4. Struktur folder
 
 ```
-monitoring_kepatuhan/
+monitoring-kepatuhan-konsesi/
+├── .github/workflows/tests.yml← CI: pytest + pipeline otomatis di setiap push (Python 3.10 & 3.12)
+├── .gitignore / .gitattributes
+├── siapkan_github.sh          ← init git, commit kode, jalankan pipeline, commit hasil, push
 ├── README.md                  ← dokumen ini
 ├── CHANGELOG.md               ← perubahan Day 1 → Day 2
 ├── config.json                ← site, path, EPSG, parameter & ambang (satu-satunya tempat angka)
@@ -168,7 +177,17 @@ python -m pytest -q
   invariant output, baseline.
 * `tests/test_pipeline.py`: CLI semua site/satu site/exit code, manifest lengkap, semua kolom terdokumentasi.
 
-## 9. Masalah umum
+## 9. Integrasi berkelanjutan (GitHub Actions)
+
+Setiap `push` ke `main` dan setiap pull request menjalankan `pytest` lalu `python run_pipeline.py` di Python 3.10
+dan 3.12. Hasil run (output, log, manifest, kamus data) bisa diunduh dari tab **Actions** → run → **Artifacts**.
+Badge di atas README berwarna hijau bila semua lolos.
+
+Manifest mencatat `git_commit` (versi kode persis yang menghasilkan angka) dan `git_kode_bersih`
+(`true` bila kode/config sama dengan commit tersebut). Untuk hasil resmi, pastikan `git_kode_bersih: true`:
+commit perubahan kode dulu, baru jalankan pipeline.
+
+## 10. Masalah umum
 
 | Gejala | Penyebab & solusi |
 |---|---|

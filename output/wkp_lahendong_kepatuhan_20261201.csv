@@ -1,0 +1,10 @@
+site,id_blok,luas_ha,overlap_ha,overlap_pct,sempadan_ha,sempadan_pct,status,alasan
+wkp_lahendong,WKP-01,100.0,0.0,0.0,0.0,0.0,PATUH,-
+wkp_lahendong,WKP-02,100.0,0.0,0.0,10.605,10.605,TIDAK PATUH,sempadan sungai 10.6% > 2.0%
+wkp_lahendong,WKP-03,100.0,0.0,0.0,0.0,0.0,PATUH,-
+wkp_lahendong,WKP-04,100.0,0.0,0.0,0.0,0.0,PATUH,-
+wkp_lahendong,WKP-05,100.0,0.0,0.0,10.789,10.789,TIDAK PATUH,sempadan sungai 10.8% > 2.0%
+wkp_lahendong,WKP-06,100.0,0.0,0.0,0.0,0.0,PATUH,-
+wkp_lahendong,WKP-07,100.0,0.0,0.0,0.272,0.272,PERLU REVIEW,sempadan sungai 0.3%
+wkp_lahendong,WKP-08,100.0,17.94,17.94,10.124,10.124,TIDAK PATUH,penyangga lindung 17.9% > 5.0%; sempadan sungai 10.1% > 2.0%
+wkp_lahendong,WKP-09,100.0,61.287,61.287,0.0,0.0,TIDAK PATUH,penyangga lindung 61.3% > 5.0%

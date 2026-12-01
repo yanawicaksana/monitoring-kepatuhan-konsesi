@@ -15,7 +15,9 @@
 - Karantina baris tanpa geometri (`output/karantina/`).
 - CLI `run_pipeline.py` (`--site`, `--buat-data-demo`, `--perbarui-baseline`, exit code 0/1/2).
 - `config.json` (sebelumnya dict di notebook), path relatif terhadap folder config.
-- 41 test pytest, `bukti.ipynb`, README, GitHub Actions.
+- 41 test pytest, `bukti.ipynb`, README.
+- Siap GitHub: `.gitignore`, `.gitattributes`, CI GitHub Actions (Python 3.10 & 3.12, hasil run sebagai artifact),
+  `siapkan_github.sh`; manifest mencatat `git_commit` dan `git_kode_bersih`.
 
 ### Diubah
 - Semua logika dipindah dari notebook ke `workflow.py`/`validasi.py`; notebook hanya memanggil.

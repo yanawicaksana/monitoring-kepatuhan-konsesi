@@ -1,0 +1,10 @@
+site,id_blok,luas_ha,overlap_ha,overlap_pct,sempadan_ha,sempadan_pct,status,alasan
+nikel_sultra,NIK-01,100.0,0.0,0.0,9.586,9.586,TIDAK PATUH,sempadan sungai 9.6% > 2.0%
+nikel_sultra,NIK-02,100.0,0.0,0.0,1.064,1.064,PERLU REVIEW,sempadan sungai 1.1%
+nikel_sultra,NIK-03,100.0,0.0,0.0,0.0,0.0,PATUH,-
+nikel_sultra,NIK-04,100.0,0.0,0.0,9.111,9.111,TIDAK PATUH,sempadan sungai 9.1% > 2.0%
+nikel_sultra,NIK-05,100.0,0.0,0.0,2.065,2.065,TIDAK PATUH,sempadan sungai 2.1% > 2.0%
+nikel_sultra,NIK-06,100.0,0.0,0.0,0.0,0.0,PATUH,-
+nikel_sultra,NIK-07,100.0,0.0,0.0,0.0,0.0,PATUH,-
+nikel_sultra,NIK-08,100.0,15.47,15.47,12.918,12.918,TIDAK PATUH,penyangga lindung 15.5% > 5.0%; sempadan sungai 12.9% > 2.0%
+nikel_sultra,NIK-09,50.0,25.143,50.287,0.225,0.45,TIDAK PATUH,penyangga lindung 50.3% > 5.0%; sempadan sungai 0.5%

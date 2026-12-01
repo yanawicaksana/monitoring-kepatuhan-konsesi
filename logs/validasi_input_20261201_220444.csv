@@ -1,0 +1,3 @@
+site,layer,aturan,level,pesan,n_baris,alasan_level
+nikel_sultra,blok,BLK-10,WARNING,1 geometri invalid (akan diperbaiki dengan make_valid),1,Geometri invalid bisa diperbaiki otomatis dengan make_valid; luas dicek ulang di validasi output.
+nikel_sultra,blok,BLK-11,WARNING,1 poligon < 0.01 ha (kemungkinan sliver),1,(BARU D2) Blok sangat kecil (sliver) biasanya sisa digitasi; tetap dihitung tapi perlu dicek.

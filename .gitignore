@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Hasil uji coba lokal (bukan hasil resmi)
+output_uji/
+bukti_*/
+
+# Arsip & OS
+*.zip
+.DS_Store
+Thumbs.db
+
+# CATATAN: output/, logs/, docs/ dan data/ (demo) SENGAJA ikut di-commit
+# karena diminta sebagai bukti pengumpulan Mini Project Day 2.
+# Bila nanti memakai data asli/rahasia, tambahkan baris berikut:
+# data/*.gpkg

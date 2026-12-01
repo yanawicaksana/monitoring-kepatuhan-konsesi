@@ -1,0 +1,10 @@
+site,id_blok,luas_ha,overlap_ha,overlap_pct,sempadan_ha,sempadan_pct,status,alasan
+sawit_riau,SAW-01,100.0,0.0,0.0,0.0,0.0,PATUH,-
+sawit_riau,SAW-02,100.0,0.0,0.0,10.731,10.731,TIDAK PATUH,sempadan sungai 10.7% > 2.0%
+sawit_riau,SAW-03,100.0,0.0,0.0,0.0,0.0,PATUH,-
+sawit_riau,SAW-04,100.0,0.0,0.0,0.0,0.0,PATUH,-
+sawit_riau,SAW-05,100.0,0.0,0.0,10.766,10.766,TIDAK PATUH,sempadan sungai 10.8% > 2.0%
+sawit_riau,SAW-06,100.0,0.0,0.0,0.0,0.0,PATUH,-
+sawit_riau,SAW-07,100.0,0.0,0.0,0.0,0.0,PATUH,-
+sawit_riau,SAW-08,100.0,14.242,14.242,10.349,10.349,TIDAK PATUH,penyangga lindung 14.2% > 5.0%; sempadan sungai 10.3% > 2.0%
+sawit_riau,SAW-09,100.0,50.026,50.026,0.0,0.0,TIDAK PATUH,penyangga lindung 50.0% > 5.0%

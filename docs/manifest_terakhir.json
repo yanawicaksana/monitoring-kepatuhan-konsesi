@@ -1,0 +1,137 @@
+{
+  "run_id": "20261201_220444",
+  "waktu_mulai": "2026-12-01T22:04:44",
+  "waktu_selesai": "2026-12-01T22:04:44",
+  "durasi_detik": 0.48,
+  "versi_workflow": "2.0.0",
+  "git_commit": null,
+  "git_kode_bersih": null,
+  "sidik_jari_kode": {
+    "workflow.py": "27d6a3f70184e972f847e3eed576b197a678f4f876ad2563ac70751b6018764e",
+    "validasi.py": "f8da22e11735c8e7f224ec3f2c677385b3ec0df636bf13075ef0b4da462575ba",
+    "run_pipeline.py": "5e3a9872156042b551a171c8339e1df3f5a556438a0880378e8cf81c16667817"
+  },
+  "lingkungan": {
+    "python": "3.13.18",
+    "geopandas": "1.2.0",
+    "shapely": "2.2.0",
+    "pyproj": "3.8.0",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3",
+    "pyogrio": "0.13.0"
+  },
+  "config": {
+    "path": "config.json",
+    "sha256": "6bf09f0512324bbf38f8c9731bedc795953c215cfe629633b440bb3f6b0b4b42",
+    "parameter": {
+      "buffer_lindung_m": 100,
+      "ambang_overlap_pct": 5.0,
+      "sempadan_sungai_m": 50,
+      "ambang_sempadan_pct": 2.0,
+      "luas_blok_minimum_ha": 0.01,
+      "jarak_maks_dari_pusat_km": 50,
+      "toleransi_baseline_pct": 1.0
+    },
+    "layer": {
+      "blok": "blok",
+      "lindung": "kawasan_lindung",
+      "sungai": "sungai"
+    },
+    "kolom_id": "id_blok"
+  },
+  "satuan": {
+    "luas": "hektar (1 ha = 10.000 m2)",
+    "persen": "0-100",
+    "crs_hitung": "UTM per site (lihat sites.*.epsg_utm)"
+  },
+  "sites_dijalankan": [
+    "sawit_riau",
+    "nikel_sultra",
+    "wkp_lahendong"
+  ],
+  "sites": {
+    "sawit_riau": {
+      "epsg_utm": 32647,
+      "sektor": "sawit",
+      "input": {
+        "path": "data/sawit_riau.gpkg",
+        "sha256": "430150a75ea05f419fd86e82869d7a62b94a6cd5b939827264a0d735d5d20ecc",
+        "bytes": 139264,
+        "diubah": "2026-12-01T22:04:43.367397"
+      },
+      "output": [
+        {
+          "path": "output/sawit_riau_kepatuhan_20261201.gpkg",
+          "sha256": "5e727ff0a3923e663be6f5c231309fdf5887bdd1a45943370d173ab2af20bebd"
+        },
+        {
+          "path": "output/sawit_riau_kepatuhan_20261201.csv",
+          "sha256": "f596e1e07cc4e3bc1d29e1659623caeb0c431883b6a4661185121e0f8683abae"
+        }
+      ],
+      "jumlah_blok": 9,
+      "status": "BERHASIL",
+      "n_temuan_input": {
+        "ERROR": 0,
+        "WARNING": 0
+      }
+    },
+    "nikel_sultra": {
+      "epsg_utm": 32751,
+      "sektor": "nikel",
+      "input": {
+        "path": "data/nikel_sultra.gpkg",
+        "sha256": "20a193f3e6129f4be635dd3b818519c7c8f7ca97167ec0c5e0ca97c4521f8b63",
+        "bytes": 139264,
+        "diubah": "2026-12-01T22:04:43.368164"
+      },
+      "output": [
+        {
+          "path": "output/nikel_sultra_kepatuhan_20261201.gpkg",
+          "sha256": "ba21d1e82e166d4c53a2e26b29ee878b1d362d4b5702eca5bcacdb43e10d7b6b"
+        },
+        {
+          "path": "output/nikel_sultra_kepatuhan_20261201.csv",
+          "sha256": "6a9d68228bddaf0ca4a05655cefb85f80ab578cd402216094cd19a9d9c72cdae"
+        }
+      ],
+      "jumlah_blok": 9,
+      "status": "BERHASIL",
+      "n_temuan_input": {
+        "ERROR": 0,
+        "WARNING": 2
+      }
+    },
+    "wkp_lahendong": {
+      "epsg_utm": 32651,
+      "sektor": "panas bumi",
+      "input": {
+        "path": "data/wkp_lahendong.gpkg",
+        "sha256": "70cf7ddf60eea2e713dbc608a2ee95b0e7d5b22ea4a4ab2c37f1a16ca69f16aa",
+        "bytes": 139264,
+        "diubah": "2026-12-01T22:04:43.368534"
+      },
+      "output": [
+        {
+          "path": "output/wkp_lahendong_kepatuhan_20261201.gpkg",
+          "sha256": "54dab2ae7b351d0be92e9535176c5fcc606472f9850df6e68944865af45c39fa"
+        },
+        {
+          "path": "output/wkp_lahendong_kepatuhan_20261201.csv",
+          "sha256": "eb0a68031cb47a2f0a712529c51f146e5e5bd3d7728eeda83539c147abadedb5"
+        }
+      ],
+      "jumlah_blok": 9,
+      "status": "BERHASIL",
+      "n_temuan_input": {
+        "ERROR": 0,
+        "WARNING": 0
+      }
+    }
+  },
+  "rekap": "output/ringkasan_20261201.csv",
+  "laporan_validasi_input": "validasi_input_20261201_220444.csv",
+  "log": "run_20261201_220444.log",
+  "kamus_data": "docs/kamus_data.md",
+  "kolom_belum_terdokumentasi": []
+}

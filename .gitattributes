@@ -1,0 +1,9 @@
+# Normalisasi akhir baris supaya diff bersih di Windows/Mac/Linux
+* text=auto eol=lf
+
+# File biner: jangan di-diff / diubah akhir barisnya
+*.gpkg binary
+*.png binary
+
+# Statistik bahasa GitHub: notebook bukti/hasil tidak dihitung sebagai kode utama
+*.ipynb linguist-documentation

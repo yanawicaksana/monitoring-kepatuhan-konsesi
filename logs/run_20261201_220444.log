@@ -1,0 +1,14 @@
+22:04:44 | INFO    | Run 20261201_220444 · workflow v2.0.0 · config 6bf09f051232
+22:04:44 | INFO    | [sawit_riau] mulai, sektor sawit, EPSG:32647
+22:04:44 | INFO    | [sawit_riau] selesai → sawit_riau_kepatuhan_20261201.gpkg | PATUH: 5, TIDAK PATUH: 4
+22:04:44 | INFO    | [nikel_sultra] mulai, sektor nikel, EPSG:32751
+22:04:44 | WARNING |   [BLK-10] blok: 1 geometri invalid (akan diperbaiki dengan make_valid)
+22:04:44 | WARNING |   [BLK-11] blok: 1 poligon < 0.01 ha (kemungkinan sliver)
+22:04:44 | WARNING |   1 geometri invalid di layer blok diperbaiki (make_valid)
+22:04:44 | INFO    | [nikel_sultra] selesai → nikel_sultra_kepatuhan_20261201.gpkg | TIDAK PATUH: 5, PATUH: 3, PERLU REVIEW: 1
+22:04:44 | INFO    | [wkp_lahendong] mulai, sektor panas bumi, EPSG:32651
+22:04:44 | INFO    | [wkp_lahendong] selesai → wkp_lahendong_kepatuhan_20261201.gpkg | PATUH: 4, TIDAK PATUH: 4, PERLU REVIEW: 1
+22:04:44 | INFO    | Laporan validasi input: validasi_input_20261201_220444.csv (2 temuan)
+22:04:44 | INFO    | Baseline ditulis: baseline_rekap.csv
+22:04:44 | INFO    | Manifest: manifest_20261201_220444.json
+22:04:44 | INFO    | Batch selesai: 3 site berhasil, 0 gagal

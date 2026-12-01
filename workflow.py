@@ -588,6 +588,21 @@ def _git_commit(folder: Path) -> str | None:
         return None
 
 
+def _git_kode_bersih(folder: Path) -> bool | None:
+    """True bila kode & config sama persis dengan commit (tidak ada perubahan belum di-commit).
+
+    Hanya file kode dan config yang diperiksa; output/log memang berubah setiap run.
+    None bila folder bukan repository git.
+    """
+    try:
+        out = subprocess.run(["git", "status", "--porcelain", "--", "workflow.py", "validasi.py",
+                              "run_pipeline.py", "config.json"], cwd=folder, capture_output=True,
+                             text=True, timeout=5, check=True).stdout
+        return out.strip() == ""
+    except Exception:
+        return None
+
+
 def tulis_manifest(manifest: dict, folder_docs: Path, run_id: str) -> Path:
     """Menyimpan manifest run ke ``docs/manifest_{run_id}.json`` dan ``docs/manifest_terakhir.json``.
 
@@ -786,6 +801,7 @@ def jalankan_semua(cfg: dict, sites: list[str] | None = None, perbarui_baseline:
         "durasi_detik": round((selesai - mulai).total_seconds(), 2),
         "versi_workflow": __version__,
         "git_commit": _git_commit(root),
+        "git_kode_bersih": _git_kode_bersih(root),
         "sidik_jari_kode": {f: sidik_jari(root / f) for f in ("workflow.py", "validasi.py", "run_pipeline.py")
                             if (root / f).exists()},
         "lingkungan": versi_lingkungan(),

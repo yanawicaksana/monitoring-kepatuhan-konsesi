@@ -1,0 +1,37 @@
+{
+  "folder_data": "data",
+  "folder_output": "output",
+  "folder_log": "logs",
+  "folder_docs": "docs",
+  "kolom_id": "id_blok",
+  "parameter": {
+    "buffer_lindung_m": 100,
+    "ambang_overlap_pct": 5.0,
+    "sempadan_sungai_m": 50,
+    "ambang_sempadan_pct": 2.0,
+    "luas_blok_minimum_ha": 0.01,
+    "jarak_maks_dari_pusat_km": 50,
+    "toleransi_baseline_pct": 1.0
+  },
+  "sites": {
+    "sawit_riau": {
+      "sektor": "sawit",
+      "epsg_utm": 32647,
+      "pusat_lonlat": [101.45, 0.55],
+      "path": "data/sawit_riau.gpkg"
+    },
+    "nikel_sultra": {
+      "sektor": "nikel",
+      "epsg_utm": 32751,
+      "pusat_lonlat": [121.60, -4.05],
+      "path": "data/nikel_sultra.gpkg"
+    },
+    "wkp_lahendong": {
+      "sektor": "panas bumi",
+      "epsg_utm": 32651,
+      "pusat_lonlat": [124.83, 1.27],
+      "path": "data/wkp_lahendong.gpkg"
+    }
+  },
+  "layer": {"blok": "blok", "lindung": "kawasan_lindung", "sungai": "sungai"}
+}

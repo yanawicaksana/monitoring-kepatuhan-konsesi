@@ -1,0 +1,11 @@
+# Lingkungan yang dipakai saat pengembangan & test (versi persis tercatat di docs/manifest_terakhir.json):
+#   Python 3.13 · geopandas 1.2.0 · shapely 2.2.0 · pyproj 3.8.0 · pandas 3.0.5 · numpy 2.5.3 · pyogrio 0.13.0 · pytest 9.1
+# Batas bawah dipakai (bukan ==) supaya tidak memaksa upgrade numpy/pandas di Google Colab.
+geopandas>=1.0
+shapely>=2.0
+pyproj>=3.6
+pandas>=2.1
+numpy>=1.26
+pyogrio>=0.7
+matplotlib>=3.7
+pytest>=8.0
